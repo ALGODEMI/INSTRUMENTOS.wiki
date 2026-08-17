@@ -3,6 +3,10 @@
 
 Toca 100 canciones con solo 4 acordes - Tutorial guitarra fácil | TikTok https://www.tiktok.com/@doc.3v/video/7651695973864983828
 
+https://www.instagram.com/reel/DZneAPiyY5B/?igsh=OWE2YmR1bDBwcHYx&igsi=OWE2YmR1bDBwcHYx
+
+
+
 ***
 
 
