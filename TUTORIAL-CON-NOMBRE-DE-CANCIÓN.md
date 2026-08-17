@@ -3,7 +3,7 @@
 
 ***
 
-# 4. Somewere over the rainbow
+# 4. Somewhere over the rainbow
 
 https://www.facebook.com/share/r/1CvC9JxvY9/
 
