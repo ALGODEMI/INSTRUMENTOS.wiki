@@ -2,6 +2,10 @@
 
 
 
+# 2. Clases de guitarra desde cero en una semana... clase 1
+
+https://www.facebook.com/share/v/1GUfXL8P62/
+
 
 
 ***
