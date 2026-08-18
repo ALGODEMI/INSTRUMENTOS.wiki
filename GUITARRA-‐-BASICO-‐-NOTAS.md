@@ -1,4 +1,7 @@
 
+# 4. Enseña como tocar la guitarra (la misma perdona del punto 3)
+
+https://www.facebook.com/share/1LtW9vQFcA/
 
 # 3. Notas musicales en el diapasón de la guitarra
 
