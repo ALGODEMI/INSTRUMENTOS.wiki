@@ -1,7 +1,9 @@
 
 # 13. Right here waiting 
 
-https://www.facebook.com/share/r/1DG5S215cq/
+Lirics: RIGHT HERE WAITING (EN ESPAÑOL) - Richard Marx - LETRAS.COM https://share.google/3Dd2SnFhysJMaEVi2
+
+guitarra: https://www.facebook.com/share/r/1DG5S215cq/
 
 ***
 
