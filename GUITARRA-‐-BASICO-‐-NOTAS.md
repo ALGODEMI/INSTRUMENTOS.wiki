@@ -1,6 +1,10 @@
 
 
+# 3. Notas musicales en el diapasón de la guitarra
 
+https://www.facebook.com/share/r/19KnT2Xgbq/
+
+***
 
 # 2. Clases de guitarra desde cero en una semana... clase 1
 
