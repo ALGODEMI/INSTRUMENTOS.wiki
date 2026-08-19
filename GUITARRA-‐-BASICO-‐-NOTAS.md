@@ -1,4 +1,17 @@
 
+
+
+
+
+# 5. Como tocar de oido
+
+https://www.facebook.com/share/v/1DVifx4RUu/
+
+Perfil
+
+
+***
+
 # 4. Enseña como tocar la guitarra (la misma perdona del punto 3)
 
 https://www.facebook.com/share/1LtW9vQFcA/
