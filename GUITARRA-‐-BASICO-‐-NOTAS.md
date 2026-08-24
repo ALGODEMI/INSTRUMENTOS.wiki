@@ -3,6 +3,12 @@
 
 
 
+# 6. Resolver tomando la tensión y dejarla en un punto de reposo
+
+https://www.instagram.com/reel/DcRcsKDxAR3/?igsi=MXI0MHA5YWV0b21rOQ==
+
+***
+
 # 5. Como tocar de oido
 
 https://www.facebook.com/share/v/1DVifx4RUu/
