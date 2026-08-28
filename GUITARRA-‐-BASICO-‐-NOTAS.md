@@ -2,6 +2,11 @@
 
 
 
+# 7. Profes
+
+https://www.instagram.com/donaldregnier?igsi=MnNpa3JjcGpwM3Vr
+
+***
 
 # 6. Resolver tomando la tensión y dejarla en un punto de reposo
 
