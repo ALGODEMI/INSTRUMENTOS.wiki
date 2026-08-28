@@ -2,9 +2,12 @@
 
 
 
-# 7. Profes
+# 7. Truco guitarristico
 
 https://www.instagram.com/donaldregnier?igsi=MnNpa3JjcGpwM3Vr
+
+Perfil
+https://www.instagram.com/reel/DcjQJENBi1M/?igsi=MWJrOWtidnl1dzVjOA==
 
 ***
 
