@@ -2,6 +2,16 @@
 
 
 
+
+# 8. Chasquido con manos
+
+https://www.instagram.com/reel/DdPji6qxz3v/?stkn=eXl6d2QzNTlwOGoy
+
+Perfil: proferafa 
+https://www.instagram.com/proferrafa?stkn=MWdqMm1tZWRvbXg2MQ==
+
+***
+
 # 7. Truco guitarristico
 
 https://www.instagram.com/donaldregnier?igsi=MnNpa3JjcGpwM3Vr
